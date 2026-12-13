@@ -17,6 +17,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **Reports are the reader-facing synthesis.** Each `##` heading states a finding as a sentence, such as "Size for ampacity, then upsize for voltage drop". Report claims should trace back to the Cited Findings in the matching notes. When you change one, check the other (see AGENTS.md).
 - **Uncertainty markers.** Notes mark draft code language (for example NFPA First/Second Draft reports) and unconfirmed numbering with `UNVERIFIED`. Keep those labels unless you confirm the item against the published edition text.
 - **`BOOK.md`** is a standalone hands-on lesson (conduit bending with hand benders), not part of the report/notes system. It cites manufacturer documents (for example the Klein Tools Conduit Bender Guide) inline next to procedures, and its worked examples use `text` code blocks for layout formulas. It is currently untracked in git.
+- **`INDEX.html`** (untracked) is a hand-maintained, self-contained landing page (inline CSS, no JS) linking the lesson, reports, notes and a question bank. It repeats `BOOK.md` section titles and each report's `##` finding headings verbatim, and links files with `%20`-encoded paths. When you rename a heading or add or rename a report or notes file, update `INDEX.html` to match. Its question-bank links point to `Electrical Trades Vault/` (an Obsidian vault, described as 21 topics × 10 cases × 10 questions), which does not exist in this checkout. Don't treat those links as broken content to "fix" without asking.
 
 ## Checks
 
